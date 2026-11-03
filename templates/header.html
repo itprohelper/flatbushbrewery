@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{TITLE}}</title>
+    <meta name="description" content="{{DESCRIPTION}}">
+    <link rel="stylesheet" href="{{CSS_PATH}}css/style.css">
+
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{GA_ID}}"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', '{{GA_ID}}');
+    </script>
+    {{HEAD_EXTRA}}
+</head>
+<body>
+    <div class="promo-banner">
+        🍺 New breweries added weekly! Check back often.
+    </div>
+    <header>
+        <div class="container">
+            <nav class="main-nav">
+                <a href="{{BASE_PATH}}index.html">Home</a>
+                <a href="{{BASE_PATH}}about.html">About</a>
+                <a href="{{BASE_PATH}}blog.html">Blog</a>
+                <a href="{{BASE_PATH}}neighborhoods.html">Neighborhoods</a>
+                <a href="{{BASE_PATH}}contact.html">Contact</a>
+            </nav>
+            {{HEADER_CONTENT}}
+        </div>
+    </header>

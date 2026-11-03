@@ -1,0 +1,47 @@
+# -----------------------------------------------------------------------------
+# .gitignore - files Git should never track for Flatbush Brewery
+# -----------------------------------------------------------------------------
+
+# Dependencies (re-created with: npm install)
+node_modules/
+
+# Local backups and live-site snapshots (never commit production data)
+flatbush-live-backup/
+*.tar.gz
+*.zip
+
+# Secrets and keys (never commit these)
+.env
+.env.*
+*.pem
+*.key
+*_ed25519
+*_rsa
+*.ppk
+
+# Logs
+*.log
+npm-debug.log*
+
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Temporary files
+*.tmp
+*.bak
+
+brewery/
+neighborhoods/
+blog/
+index.html
+about.html
+contact.html
+privacy.html
+blog.html
+neighborhoods.html
+sitemap.xml

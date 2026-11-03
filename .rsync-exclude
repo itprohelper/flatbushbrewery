@@ -1,0 +1,16 @@
+node_modules/
+posts/
+templates/
+generate-breweries.js
+Dockerfile
+docker-compose.yml
+.dockerignore
+.git/
+.DS_Store
+package.json
+package-lock.json
+.htaccess
+cgi-bin/
+.well-known/
+dale.sh
+.rsync-exclude
