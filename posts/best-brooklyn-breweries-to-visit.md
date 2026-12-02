@@ -4,7 +4,7 @@ description: Two standout Brooklyn breweries worth visiting this year, with subw
 date: 2026-11-06
 ---
 
-Brooklyn has one of the most dynamic craft beer scenes in the country. From Williamsburg taprooms to Gowanus warehouses, the borough offers something for every kind of beer lover. Here are two breweries worth adding to your list, with directions by subway.
+[Brooklyn](/neighborhoods/brooklyn.html) has one of the most dynamic craft beer scenes in the country. From Williamsburg taprooms to Gowanus warehouses, the borough offers something for every kind of beer lover. Here are two breweries worth adding to your list, with directions by subway.
 
 ## Brooklyn Brewery (Williamsburg)
 

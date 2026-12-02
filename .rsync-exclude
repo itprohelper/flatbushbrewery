@@ -14,3 +14,4 @@ cgi-bin/
 .well-known/
 dale.sh
 .rsync-exclude
+README.md

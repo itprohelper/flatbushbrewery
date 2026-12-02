@@ -5,3 +5,4 @@ node_modules
 deploy.sh
 .rsync-exclude
 posts/
+README.md
